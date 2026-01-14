@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+body {
+  @apply m-0 font-sans bg-rose-50;
+}
+/* Hide scrollbars but keep scrolling */
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE & old Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Edge (Chromium) */
+}
